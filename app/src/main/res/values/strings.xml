@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HandicapApp</string>
+    <string name="google_maps_key">API key</string>
+
+</resources>
